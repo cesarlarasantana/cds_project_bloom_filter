@@ -1,0 +1,19 @@
+SLURM_JOB_ID: 10078998
+SLURM_JOB_USER: vsc37538
+SLURM_JOB_ACCOUNT: lp_mindwell_pilot
+SLURM_JOB_NAME: Test_Execution
+SLURM_CLUSTER_NAME: mindwell
+SLURM_JOB_PARTITION: interactive
+SLURM_NNODES: 1
+SLURM_NODELIST: l11i33
+SLURM_JOB_CPUS_PER_NODE: 1
+Date: Thu Jun 11 08:42:23 CEST 2026
+Walltime: 00-01:00:00
+========================================================================
+Installing libraries...
+Installed kernelspec bloom_hpc in /vsc-hard-mounts/leuven-user/375/vsc37538/.local/share/jupyter/kernels/bloom_hpc
+Executing Test 1+2 Demo and converting to HTML...
+[NbConvertApp] Converting notebook Tests_1+2_Demo.ipynb to html
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 454043 bytes to Results_Test_1+2.html
+HPC Batch Job Finished.
