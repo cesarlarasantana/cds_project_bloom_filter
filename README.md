@@ -28,8 +28,7 @@ For large-scale benchmarks, we utilized the **VSC infrastructure** via the **Ope
 *   Performance was identical for **Natural Language (Words)** and **DNA Sequences**, validating the robustness of the MurmurHash3 family for both high-entropy and low-entropy data types.
 
 ### Test 2: Time and Performance
-*   Benchmarks confirmed that total execution time increases linearly with the number of items, proving each individual operation takes constant time ($O(k)$).
-*   At a target FPR of 1%, the Bloom Filter provided a **16.7x Space-Saving Factor** compared to raw string storage. 
+*   Benchmarks confirmed that total execution time increases linearly with the number of items, proving each individual operation takes constant time ($O(k)$). 
 *   HPC nodes processed **1,000,000 items in approximately 1.0 seconds**, proving the structure's suitability for Big Data applications and supercomputing environments.
 
 ## 5. Repository Structure
@@ -47,7 +46,7 @@ The primary analysis is contained within the `Tests_1+2_Demo.ipynb` notebook. Th
 3. Interactive visualization of performance benchmarks.
 
 ### Batch Execution
-For non-interactive benchmarking, a SLURM job script (`job_script.sh`) is provided. This script automates the execution of the performance tests on the **Wice** cluster nodes, capturing the structured output and timing results in a dedicated text file for scientific review.
+For non-interactive benchmarking, a SLURM job script (`job_script.sh`) is provided. This script automates the execution of the (`Tests_1+2_Demo.ipynb`) notebook on the **Mindwell** cluster nodes, ensuring that timing results are gathered in a dedicated, high-performance environment free from local hardware limitations. The batch generates an HTML version of the complete analysis (`Results_Test_1+2.html`), which preserves all Plotly interactive visualizations. An execution log (`test_execution.txt`) is also produced to record the system state and necessary installations.
 
 ## 7. Mathematical Formulas
 The Bloom Filter's parameters $m$ (bit count) and $k$ (hash iterations) were derived from the target False Positive Rate ($p$) and the number of expected items ($n$) using the following calculations:
